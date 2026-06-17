@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>致徐速骏专属秘密页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ff00ff;
+            font-family: "宋体";
+            overflow-x: hidden;
+            transition: 0.1s;
+        }
+
+        /* 彩虹闪烁文字 */
+        .flash-text {
+            font-size: 40px;
+            font-weight: 900;
+            animation: colorFlash 0.3s infinite;
+            text-align: center;
+            margin: 30px 0;
+            color: #00ff00;
+        }
+
+        @keyframes colorFlash {
+            0% {
+                color: red;
+            }
+
+            20% {
+                color: yellow;
+            }
+
+            40% {
+                color: lime;
+            }
+
+            60% {
+                color: blue;
+            }
+
+            80% {
+                color: purple;
+            }
+
+            100% {
+                color: orange;
+            }
+        }
+
+        /* 左右摇晃文字 */
+        .shake-text {
+            font-size: 26px;
+            animation: shake 0.2s infinite alternate;
+            text-align: center;
+            margin: 20px;
+        }
+
+        @keyframes shake {
+            from {
+                transform: translateX(-15px);
+            }
+
+            to {
+                transform: translateX(15px);
+            }
+        }
+
+        /* 页面整体抖动动画 */
+        @keyframes bodyShake {
+            0% {
+                transform: translate(3px, 3px);
+            }
+
+            25% {
+                transform: translate(-3px, -3px);
+            }
+
+            50% {
+                transform: translate(-3px, 3px);
+            }
+
+            75% {
+                transform: translate(3px, -3px);
+            }
+
+            100% {
+                transform: translate(3px, 3px);
+            }
+        }
+
+        .page-shake {
+            animation: bodyShake 0.08s infinite;
+        }
+
+        /* 上下滚动告白横幅 */
+        .scroll-box {
+            background: yellow;
+            padding: 10px;
+            overflow: hidden;
+            height: 50px;
+            margin: 40px 0;
+        }
+
+        .scroll-text {
+            font-size: 28px;
+            color: red;
+            white-space: nowrap;
+            animation: scrollMove 4s linear infinite;
+        }
+
+        @keyframes scrollMove {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        /* 跳动爱心 */
+        .heart {
+            font-size: 80px;
+            text-align: center;
+            animation: beat 0.5s infinite;
+            margin: 50px 0;
+            color: black;
+        }
+
+        @keyframes beat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.4);
+            }
+        }
+
+        /* 尬语录框 匹配你截图黄绿虚线边框 */
+        .talk-box {
+            width: 85%;
+            margin: 50px auto;
+            border: 8px dashed green;
+            background: #fff700;
+            padding: 30px;
+        }
+
+        .talk-box p {
+            font-size: 22px;
+            line-height: 2.2;
+            color: darkred;
+            font-weight: bold;
+        }
+
+        /* 按钮区域 */
+        .btn-wrap {
+            margin: 60px auto;
+            text-align: center;
+        }
+
+        #yesBtn {
+            font-size: 24px;
+            padding: 20px 40px;
+            background: red;
+            color: white;
+            border: 5px solid yellow;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-right: 40px;
+        }
+
+        #noBtn {
+            font-size: 18px;
+            padding: 10px 20px;
+            background: gray;
+            color: white;
+            border: 3px solid black;
+            cursor: pointer;
+            position: relative;
+        }
+
+        /* 底部小字 */
+        .footer {
+            margin-top: 80px;
+            font-size: 16px;
+            color: black;
+            text-align: center;
+        }
+
+        /* 同意成功文字 */
+        .success {
+            font-size: 50px;
+            color: lime;
+            text-align: center;
+            display: none;
+            margin: 30px 0;
+            animation: colorFlash 0.2s infinite;
+        }
+    </style>
+</head>
+
+<body id="pageBody">
+    <div class="flash-text">徐速骏！！这是专门为你做的专属页面！！</div>
+
+    <div class="heart">♥♥♥♥♥♥♥♥♥♥</div>
+
+    <div class="scroll-box">
+        <div class="scroll-text">全世界最可爱的男生徐速骏 我偷偷关注你好久啦 不许害羞！！</div>
+    </div>
+
+    <div class="shake-text">不要躲开！点开就是缘分！</div>
+
+    <div class="talk-box">
+        <p>致 独一无二的徐速骏：</p>
+        <p>每次上课偷偷看你的侧脸，我心跳都会砰砰直跳</p>
+        <p>别人再好都与我无关，只有你徐速骏最特别</p>
+        <p>希望徐速骏每天开开心心，永远没有烦恼</p>
+        <p>偷偷说一句：我早就喜欢你很久了，全班只有你不知道</p>
+        <p>下次见面能不能主动和我说句话呀，我会开心一整天</p>
+        <p>现在请你做出选择，接受我的心意好不好！</p>
+    </div>
+
+    <div class="flash-text">请选择你要不要接受我的心意！！</div>
+
+    <!-- 接受/拒绝按钮 这里就是缺失的模块 -->
+    <div class="btn-wrap">
+        <button id="yesBtn">我愿意接受！</button>
+        <button id="noBtn">我不要</button>
+    </div>
+
+    <div class="success" id="successTip">太好了！徐速骏同意啦！！全班都知道咯！！</div>
+
+    <div class="shake-text footer">徐速骏看到这里不许关掉页面！！</div>
+
+    <script>
+        // 打开弹窗
+        setTimeout(() => {
+            alert("徐速骏！终于被你点开我的秘密页面了！");
+        }, 500)
+        setTimeout(() => {
+            alert("别划走！里面全是想对你说的心里话！");
+        }, 1800)
+        setTimeout(() => {
+            alert("现在快选择接受我的心意，点拒绝会有惩罚！");
+        }, 3000)
+
+        const pageBody = document.getElementById('pageBody');
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const successTip = document.getElementById('successTip');
+        let yesSize = 24;
+
+        // 点击拒绝触发惩罚
+        noBtn.addEventListener('click', () => {
+            pageBody.classList.add('page-shake');
+            yesSize += 8;
+            yesBtn.style.fontSize = yesSize + 'px';
+            yesBtn.style.padding = (20 + yesSize / 2) + 'px ' + (40 + yesSize) + 'px';
+            // 拒绝按钮乱跑
+            const maxX = window.innerWidth - noBtn.offsetWidth;
+            const maxY = window.innerHeight - noBtn.offsetHeight;
+            const randomX = Math.floor(Math.random() * maxX);
+            const randomY = Math.floor(Math.random() * maxY);
+            noBtn.style.left = randomX + 'px';
+            noBtn.style.top = randomY + 'px';
+            alert("不许拒绝徐速骏！再点拒绝接受按钮会变得更大！");
+        })
+
+        // 点击接受结束惩罚
+        yesBtn.addEventListener('click', () => {
+            pageBody.classList.remove('page-shake');
+            noBtn.style.display = 'none';
+            successTip.style.display = 'block';
+            alert("太棒啦徐速骏！全班马上都能知道你同意啦！");
+        })
+    </script>
+</body>
+
+</html>
